@@ -106,5 +106,6 @@ public class Main {
                 dinisSalaryDifferenceYr + " рублей в год");
         System.out.println("Динис теперь получает " + newChristinaSalary + " рублей. Годовой доход вырос на " +
                 christinaSalaryDifferenceYr + " рублей в год");
+
     }
 }
